@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "openh264",
+        "License": "BSD-2-Clause",
+        "License File": "LICENSE",
+        "Version Number": "652bdb7719f30b52b08e506645a7322ff1b2cc6f",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/cisco/openh264@652bdb7719f30b52b08e506645a7322ff1b2cc6f",
+        "Description": "第三方软件openh264，H.264视频编解码库"
+    }
+]
